@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Forteviq is a concept for a secure, cloud-connected building automation platform for HVAC and refrigeration. Explore the product vision and working Admin foundation.">
+<meta name="theme-color" content="#14243D">
+<title>Forteviq | Intelligent Building Automation</title>
+<link rel="icon" type="image/svg+xml" href="assets/forteviq/img/icon.svg">
+<link rel="stylesheet" href="assets/css/plugins.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/forteviq/forteviq.css">
+<script defer src="assets/forteviq/config.js"></script>
+<script defer src="assets/forteviq/site.js"></script>
+</head>
+<body class="box-layout">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="content-wrapper bg-light">
+<header class="position-absolute w-100 pt-1" id="top">
+<nav class="navbar navbar-expand-lg center-nav transparent navbar-dark caret-none" aria-label="Main navigation">
+<div class="container flex-lg-row flex-nowrap align-items-center">
+<a class="navbar-brand" href="#top"><img src="assets/forteviq/img/brand-white.svg" alt="Forteviq" width="175" height="54"></a>
+<div class="navbar-collapse offcanvas offcanvas-nav offcanvas-start" id="site-nav" tabindex="-1" aria-label="Site menu">
+<div class="offcanvas-header d-lg-none"><h2 class="text-white fs-25 mb-0">Forteviq</h2><button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close menu"></button></div>
+<div class="offcanvas-body ms-lg-auto d-flex flex-column h-100">
+<ul class="navbar-nav">
+<li class="nav-item"><a class="nav-link" href="#platform">Platform</a></li>
+<li class="nav-item"><a class="nav-link" href="#capabilities">Capabilities</a></li>
+<li class="nav-item"><a class="nav-link" href="#architecture">Architecture</a></li>
+<li class="nav-item"><a class="nav-link" href="#applications">Applications</a></li>
+</ul>
+<a href="https://admin.forteviq.com" data-admin class="btn btn-sm btn-primary d-lg-none mt-5">Open Admin <i class="uil uil-arrow-up-right" aria-hidden="true"></i></a>
+</div></div>
+<div class="navbar-other ms-auto"><ul class="navbar-nav flex-row align-items-center ms-auto">
+<li class="nav-item d-none d-lg-block"><a class="btn btn-sm btn-outline-white" data-admin href="https://admin.forteviq.com">Admin login <i class="uil uil-arrow-up-right" aria-hidden="true"></i></a></li>
+<li class="nav-item d-lg-none"><button class="fv-menu" type="button" data-bs-toggle="offcanvas" data-bs-target="#site-nav" aria-controls="site-nav" aria-label="Open menu"><i class="uil uil-bars"></i></button></li>
+</ul></div>
+</div></nav>
+</header>
+<main id="main">
+<section class="wrapper gradient-8 bg-lines fv-hero">
+<div class="container pt-17 pt-md-19 pb-21 pb-lg-23 text-center position-relative">
+<div class="row"><div class="col-lg-11 col-xl-10 mx-auto">
+<h1 class="display-1 text-white mb-5">Intelligent buildings.<br><span class="sky-text">Connected by design.</span></h1>
+<p class="lead text-white mx-auto hero-intro mb-7">A new vision for building automation: secure, resilient HVAC and refrigeration management across your entire portfolio—from a single interface.</p>
+<div class="d-flex flex-wrap justify-content-center gap-3"><a class="btn btn-lg btn-primary" data-admin href="https://admin.forteviq.com">Experience Forteviq <i class="uil uil-arrow-up-right" aria-hidden="true"></i></a><a class="btn btn-lg btn-outline-white" href="#platform">Explore the platform</a></div>
+<p class="hero-note mb-0 mt-4">Product concept · Working Admin foundation available to explore</p>
+</div></div></div></section>
+<section class="wrapper bg-light" id="platform">
+<div class="container pb-15 pb-md-17 position-relative">
+<figure class="fv-campus rounded mt-n21 mt-lg-n23 mb-12 mb-md-14 position-relative">
+<img src="assets/forteviq/img/campus.webp" width="2172" height="692" alt="Modern commercial campus at dusk, with illuminated office buildings">
+<div class="campus-caption"><span><i class="uil uil-building" aria-hidden="true"></i> One platform. Every building.</span><span class="d-none d-sm-inline">HVAC · Refrigeration · Energy</span></div>
+</figure>
+<div class="row gy-10 gy-sm-13 gx-md-8 gx-xl-12 align-items-center mb-10 mb-md-12">
+<div class="col-lg-6 order-lg-2"><h2 class="eyebrow">The platform</h2><h3 class="display-3 mb-5">See the big picture. Act at the equipment level.</h3><p>Forteviq brings a portfolio of buildings, controllers and equipment into one operational view. Understand what's happening, identify abnormal conditions and make informed decisions without switching between disconnected systems.</p>
+<ul class="icon-list bullet-bg bullet-soft-primary mb-6"><li><i class="uil uil-check"></i> Portfolio, building and equipment views</li><li><i class="uil uil-check"></i> Verified setpoints, schedules and alarm workflows</li><li><i class="uil uil-check"></i> Historical trends and equipment diagnostics</li></ul><a href="#capabilities" class="text-primary more hover">Explore capabilities</a></div>
+<div class="col-lg-6 order-lg-1">
+<div class="preview shadow-lg" aria-label="Interactive illustrative BAS dashboard">
+<div class="preview-top"><img src="assets/forteviq/img/brand-white.svg" width="100" alt="Forteviq"><span>Portfolio overview</span></div>
+<div class="preview-body">
+<div class="preview-heading"><div><small>ILLUSTRATIVE BAS PREVIEW</small><h4 id="site-title">Portfolio overview</h4></div><label class="visually-hidden" for="site-selector">Select building</label><select id="site-selector" class="preview-select"><option value="all">All buildings</option><option value="office">North Campus</option><option value="retail">Retail Center</option><option value="cold">Cold Storage</option></select></div>
+<div class="preview-metrics"><div><span>Equipment</span><strong id="metric-equipment">128</strong></div><div><span>Online</span><strong class="good" id="metric-online">125</strong></div><div><span>Alerts</span><strong class="warn" id="metric-alerts">3</strong></div></div>
+<div class="preview-chart"><div><b id="chart-title">Average zone temperature</b><small id="chart-unit">°F · Last 24h</small></div><div class="trend" aria-hidden="true"><div class="trend-labels"><span id="chart-high">76°</span><span id="chart-mid">72°</span><span id="chart-low">68°</span></div><div class="trend-plot" id="trend-plot"><canvas id="trend-canvas" width="520" height="130"></canvas></div></div><p class="visually-hidden" id="trend-summary">Simulated average temperature fluctuates between 70 and 74 degrees Fahrenheit over 24 hours.</p><div class="trend-time"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div></div>
+<div class="preview-table"><b>Equipment status</b><div id="equipment-list"></div></div>
+<div class="preview-foot"><i class="uil uil-info-circle"></i> Simulated data · not connected to live equipment</div>
+</div></div></div></div>
+<div class="row gx-lg-8 gx-xl-12 gy-6">
+<div class="col-lg-4"><div class="d-flex"><span class="fv-icon me-4"><i class="uil uil-dashboard"></i></span><div><h4>Unified operations</h4><p class="mb-0">Manage distributed sites through a single, responsive web console.</p></div></div></div>
+<div class="col-lg-4"><div class="d-flex"><span class="fv-icon me-4"><i class="uil uil-server-network"></i></span><div><h4>Resilient control</h4><p class="mb-0">Keep commissioned local schedules and monitoring running through WAN outages.</p></div></div></div>
+<div class="col-lg-4"><div class="d-flex"><span class="fv-icon me-4"><i class="uil uil-shield-check"></i></span><div><h4>Security by design</h4><p class="mb-0">Protect operational networks with device identity, access policies and auditable actions.</p></div></div></div>
+</div></div></section>
+<section class="wrapper bg-dark text-inverse fv-dark" id="capabilities">
+<div class="container py-15 py-md-17">
+<div class="row text-center"><div class="col-lg-10 col-xl-9 mx-auto"><h2 class="eyebrow">Capabilities</h2><h3 class="display-3 text-white mb-5">Everything you need to understand and operate your buildings.</h3><p class="section-intro mb-10">A proposed integrated BAS spanning monitoring, supervisory control, analytics and site commissioning.</p></div></div>
+<div class="row gx-lg-8 gx-xl-10 gy-9">
+<div class="col-md-6 col-lg-4"><div class="d-flex flex-row"><span class="fv-feature-icon me-4"><i class="uil uil-temperature" aria-hidden="true"></i></span><div><h4 class="text-white mb-2">HVAC management</h4><p class="mb-0">Monitor air handlers, rooftop units, zones, chillers and boilers. Manage approved occupancy schedules, setpoints and temporary overrides.</p></div></div></div>
+<div class="col-md-6 col-lg-4"><div class="d-flex flex-row"><span class="fv-feature-icon me-4"><i class="uil uil-snowflake" aria-hidden="true"></i></span><div><h4 class="text-white mb-2">Refrigeration monitoring</h4><p class="mb-0">Track refrigerated cases, walk-ins and cold rooms. Detect sustained temperature excursions, door events, defrost cycles and sensor faults.</p></div></div></div>
+<div class="col-md-6 col-lg-4"><div class="d-flex flex-row"><span class="fv-feature-icon me-4"><i class="uil uil-bell" aria-hidden="true"></i></span><div><h4 class="text-white mb-2">Alarms & fault detection</h4><p class="mb-0">Prioritize equipment issues using thresholds, delays, recovery rules and alarm history. Route important notifications to the right people.</p></div></div></div>
+<div class="col-md-6 col-lg-4"><div class="d-flex flex-row"><span class="fv-feature-icon me-4"><i class="uil uil-chart-line" aria-hidden="true"></i></span><div><h4 class="text-white mb-2">Trends & energy insights</h4><p class="mb-0">Visualize equipment behavior, compare consumption across sites and investigate opportunities to reduce energy waste with metered data.</p></div></div></div>
+<div class="col-md-6 col-lg-4"><div class="d-flex flex-row"><span class="fv-feature-icon me-4"><i class="uil uil-calendar-alt" aria-hidden="true"></i></span><div><h4 class="text-white mb-2">Desired-state management</h4><p class="mb-0">Publish schedules, thresholds and approved settings as versioned configurations. Verify what each Supervisor actually applied.</p></div></div></div>
+<div class="col-md-6 col-lg-4"><div class="d-flex flex-row"><span class="fv-feature-icon me-4"><i class="uil uil-sitemap" aria-hidden="true"></i></span><div><h4 class="text-white mb-2">Discovery & commissioning</h4><p class="mb-0">Discover BACnet devices, inventory capabilities, map points and review newly detected equipment before enabling supervisory writes.</p></div></div></div>
+<div class="col-md-6 col-lg-4"><div class="d-flex flex-row"><span class="fv-feature-icon me-4"><i class="uil uil-shield-check" aria-hidden="true"></i></span><div><h4 class="text-white mb-2">Identity & access</h4><p class="mb-0">Plan for per-tenant roles, MFA, enterprise SSO, audit trails and individually authenticated Supervisors.</p></div></div></div>
+<div class="col-md-6 col-lg-4"><div class="d-flex flex-row"><span class="fv-feature-icon me-4"><i class="uil uil-cloud-wifi" aria-hidden="true"></i></span><div><h4 class="text-white mb-2">Remote device management</h4><p class="mb-0">Extend the existing Forteviq foundation to manage appliance health, remote diagnostics, software versions and approved updates.</p></div></div></div>
+<div class="col-md-6 col-lg-4"><div class="d-flex flex-row"><span class="fv-feature-icon me-4"><i class="uil uil-robot" aria-hidden="true"></i></span><div><h4 class="text-white mb-2">AI-assisted operations</h4><p class="mb-0">Ask natural-language questions about anomalies, equipment performance and schedules. Surface evidence from authorized telemetry for human review.</p></div></div></div>
+</div></div></section>
+<section class="wrapper bg-light" id="architecture">
+<div class="container py-15 py-md-17">
+<div class="row gy-10 gx-lg-10 gx-xl-12 align-items-center mb-13">
+<div class="col-lg-5"><h2 class="eyebrow">Architecture</h2><h3 class="display-3 mb-5">Cloud visibility. Local autonomy.</h3><p>Forteviq is designed around autonomous on-site Supervisors and a centralized server. The cloud manages the fleet, while the edge performs commissioned supervisory functions even when the internet is unavailable.</p><ul class="icon-list bullet-bg bullet-soft-primary"><li><i class="uil uil-check"></i> Outbound authenticated HTTPS from each site</li><li><i class="uil uil-check"></i> Local schedules, alarms and buffered history</li><li><i class="uil uil-check"></i> Desired versus applied configuration and command verification</li><li><i class="uil uil-check"></i> Existing controllers retain equipment protection and safety interlocks</li></ul></div>
+<div class="col-lg-7"><div class="arch-card shadow-lg">
+<div class="arch-cloud"><i class="uil uil-cloud"></i><div><h4>Forteviq Cloud</h4><p>Portfolio management · API · history · Admin</p></div></div>
+<div class="arch-link"><span>Outbound HTTPS · secure synchronization</span></div>
+<div class="arch-sites">
+<div class="arch-site"><div class="site-label"><i class="uil uil-building"></i> Office campus</div><div class="arch-node"><i class="uil uil-server"></i> Supervisor</div><div class="arch-down"></div><div class="arch-field"><i class="uil uil-wind"></i><span>HVAC controllers<br><small>BACnet/IP · BACnet/SC*</small></span></div></div>
+<div class="arch-site"><div class="site-label"><i class="uil uil-store"></i> Retail & cold chain</div><div class="arch-node"><i class="uil uil-server"></i> Supervisor</div><div class="arch-down"></div><div class="arch-field"><i class="uil uil-snowflake"></i><span>Refrigeration<br><small>Routed / gateway devices</small></span></div></div>
+</div><p class="arch-caption mb-0">*BACnet/SC is a planned integration. Existing MS/TP and Modbus devices are initially supported through commissioned routers or gateways.</p>
+</div></div></div>
+<div class="row gy-8 gx-lg-8 align-items-center"><div class="col-lg-6"><figure class="rounded plant-photo"><img src="assets/forteviq/img/mechanical.webp" width="1100" alt="Modern building mechanical room with industrial air-handling equipment" loading="lazy"></figure></div>
+<div class="col-lg-6"><h2 class="eyebrow">Open integration</h2><h3 class="display-3 mb-4">Build on the infrastructure you already have.</h3><p>Designed for heterogeneous building environments, Forteviq aims to integrate with existing field controllers instead of requiring wholesale replacement.</p><div class="protocols"><span>BACnet/IP</span><span>BACnet/SC · planned</span><span>BACnet MS/TP · via router</span><span>Modbus · via gateway</span><span>REST APIs</span></div><p class="small mt-4 mb-0">Device and protocol compatibility will be validated as part of commissioning and pilot qualification.</p></div></div>
+</div></section>
+<section class="wrapper bg-gray" id="applications"><div class="container py-15 py-md-17">
+<div class="row text-center"><div class="col-xl-9 mx-auto"><h2 class="eyebrow">Applications</h2><h3 class="display-3 mb-4">A more connected way to run your facilities.</h3><p class="mb-9">One adaptable platform for the needs of different building portfolios.</p></div></div>
+<div class="row gy-5">
+<div class="col-md-6 col-lg-4"><article class="card application-card h-100"><div class="card-body"><span class="fv-icon mb-4"><i class="uil uil-building"></i></span><h4>Commercial & campus</h4><p>Coordinate comfort and occupancy schedules across offices, education campuses and multi-building properties.</p><ul><li>Zone and equipment visibility</li><li>Centralized schedule deployment</li><li>Energy trend analysis</li></ul></div></article></div>
+<div class="col-md-6 col-lg-4"><article class="card application-card h-100"><div class="card-body"><span class="fv-icon mb-4"><i class="uil uil-store"></i></span><h4>Retail & grocery</h4><p>Bring HVAC and refrigeration into the same operating view across distributed stores.</p><ul><li>Refrigerated case monitoring</li><li>Defrost-aware alarm rules</li><li>Cross-site issue triage</li></ul></div></article></div>
+<div class="col-md-6 col-lg-4"><article class="card application-card h-100"><div class="card-body"><span class="fv-icon mb-4"><i class="uil uil-snowflake"></i></span><h4>Cold storage & logistics</h4><p>Track environmental conditions, investigate excursions and maintain visibility across warehouse zones.</p><ul><li>Temperature trends</li><li>Sensor-quality awareness</li><li>Alarm and acknowledgment history</li></ul></div></article></div>
+</div></div></section>
+<section class="wrapper bg-light" id="intelligence"><div class="container py-15 py-md-17"><div class="row gy-10 align-items-center gx-xl-12">
+<div class="col-lg-6"><h2 class="eyebrow">Intelligence</h2><h3 class="display-3 mb-5">From building data to actionable insight.</h3><p>Forteviq's product vision includes an AI-assisted operations experience that helps teams find relevant information faster—without replacing operator judgment or granting unrestricted control of equipment.</p><p class="mb-0">Ask about abnormal trends, equipment alarms, and scheduled settings, with answers grounded in site-scoped data and visible timestamps.</p></div>
+<div class="col-lg-6"><div class="assistant-card shadow-lg"><div class="assistant-head"><span class="fv-icon"><i class="uil uil-robot"></i></span><div><h4 class="mb-0">Forteviq Assistant</h4><small>Concept illustration · simulated response</small></div></div><div class="assistant-question">Any abnormalities in North Campus today?</div><div class="assistant-answer"><b>Two conditions merit review.</b><p class="mb-3">AHU-03 shows elevated supply-air temperature, and Zone 214 has remained above its occupied cooling setpoint for 35 minutes.</p><div class="assistant-evidence"><i class="uil uil-chart-line"></i> Source: simulated point history · 10:35 AM</div><div class="assistant-evidence"><i class="uil uil-bell"></i> Suggested next step: review AHU-03 trend and alarm history.</div></div></div></div>
+</div></div></section>
+<section class="wrapper gradient-8 bg-lines fv-cta" id="demo"><div class="container py-15 py-md-17 text-center position-relative"><div class="row"><div class="col-lg-9 mx-auto"><h2 class="display-3 text-white mb-4">Experience the foundation of Forteviq.</h2><p class="lead text-white mb-6">Explore the working device-management Admin, create an account through the Admin service, and see the foundation for our next chapter in building automation.</p><a class="btn btn-lg btn-primary" data-admin href="https://admin.forteviq.com">Launch Forteviq Admin <i class="uil uil-arrow-up-right"></i></a><p class="hero-note mt-4 mb-0">The BAS functions shown above are proposed product capabilities, not a deployed building-controls service.</p></div></div></div></section>
+</main>
+</div>
+<footer class="wrapper bg-dark text-inverse fv-dark"><div class="container py-9"><div class="row gy-5 align-items-center"><div class="col-md-5"><a href="#top"><img src="assets/forteviq/img/brand-white.svg" width="170" alt="Forteviq"></a><p class="mb-0 mt-2">Secure, connected building automation.</p></div><div class="col-md-7"><nav aria-label="Footer navigation" class="footer-nav"><a href="#platform">Platform</a><a href="#architecture">Architecture</a><a href="#applications">Applications</a><a data-admin href="https://admin.forteviq.com">Admin login</a></nav><p class="small mb-0 mt-3">© <span id="year">2026</span> Anasazi Precision Engineering LLC. Product concept for evaluation; no customer or performance claims are implied.</p></div></div></div></footer>
+<script src="assets/js/plugins.js"></script>
+</body></html>
